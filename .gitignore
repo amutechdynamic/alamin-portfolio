@@ -1,0 +1,30 @@
+# Dependencies and build output
+node_modules/
+dist/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.local
+
+# Private keys and local credentials
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+.ssh/
+id_rsa
+id_ed25519
+id_dsa
+id_ecdsa
+credentials.json
+credentials.*.json
+secrets.json
+secrets.*.json
+
+# Local logs
+*.log
